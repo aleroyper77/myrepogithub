@@ -1,4 +1,4 @@
 console.log("Hello");
 
-console.log("more changes")
-console.log("Gododbye")
+console.log("more changes");
+console.log("Gododbye");
